@@ -1,0 +1,11 @@
+{
+  "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/Sources/CameraHelperWindow/ApplicationController.swift" : {
+    "abi-baseline-json" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow.abi.json",
+    "const-values" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.swiftconstvalues",
+    "dependencies" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.d",
+    "diagnostics" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.dia",
+    "swiftdoc" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow.swiftdoc",
+    "swiftmodule" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow.swiftmodule",
+    "swiftsourceinfo" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow.swiftsourceinfo"
+  }
+}

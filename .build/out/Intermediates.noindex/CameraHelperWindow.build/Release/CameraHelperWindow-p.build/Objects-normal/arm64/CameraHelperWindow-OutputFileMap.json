@@ -1,0 +1,31 @@
+{
+  "" : {
+    "const-values" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.swiftconstvalues",
+    "dependencies" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.d",
+    "diagnostics" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.dia",
+    "emit-module-dependencies" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary-emit-module.dia",
+    "pch" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraHelperWindow-primary.swiftdeps"
+  },
+  "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/Sources/CameraHelperWindow/ApplicationController.swift" : {
+    "index-unit-output-path" : "/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/ApplicationController.o",
+    "llvm-bc" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/ApplicationController.bc",
+    "object" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/ApplicationController.o"
+  },
+  "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/Sources/CameraHelperWindow/CameraDeviceMonitor.swift" : {
+    "index-unit-output-path" : "/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraDeviceMonitor.o",
+    "llvm-bc" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraDeviceMonitor.bc",
+    "object" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/CameraDeviceMonitor.o"
+  },
+  "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/Sources/CameraHelperWindow/PreviewWindowController.swift" : {
+    "index-unit-output-path" : "/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/PreviewWindowController.o",
+    "llvm-bc" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/PreviewWindowController.bc",
+    "object" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/PreviewWindowController.o"
+  },
+  "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/Sources/CameraHelperWindow/main.swift" : {
+    "index-unit-output-path" : "/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/andreasbrolund/Documents/Sources/Camera Helper Window/.build/out/Intermediates.noindex/CameraHelperWindow.build/Release/CameraHelperWindow-p.build/Objects-normal/arm64/main.o"
+  }
+}

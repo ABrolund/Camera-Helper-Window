@@ -15,7 +15,7 @@ DOMAIN="gui/$(id -u)"
 
 mkdir -p "$HOME/Applications" "$LAUNCH_AGENT_DIR" "$LOG_DIR"
 
-# Einen eventuell laufenden alten Stand beenden und ersetzen.
+# Stop and replace any previously running version.
 launchctl bootout "$DOMAIN" "$LAUNCH_AGENT" 2>/dev/null || true
 pkill -x CameraHelperWindow 2>/dev/null || true
 rm -rf "$TARGET_APP"
@@ -34,8 +34,8 @@ cat > "$LAUNCH_AGENT" <<PLIST
     </array>
     <key>RunAtLoad</key>
     <true/>
-    <key>LimitLoadToSessionType</key>
-    <string>Aqua</string>
+    <key>KeepAlive</key>
+    <true/>
     <key>ProcessType</key>
     <string>Interactive</string>
     <key>StandardOutPath</key>
@@ -51,9 +51,9 @@ launchctl bootstrap "$DOMAIN" "$LAUNCH_AGENT"
 launchctl kickstart -k "$DOMAIN/com.andreasbrolund.CameraHelperWindow"
 
 echo
-echo "Camera Helper Window wurde installiert und gestartet."
-echo "App:  $TARGET_APP"
-echo "Log:  $LOG_FILE"
-echo "Fehler-Log: $ERROR_LOG_FILE"
+echo "Camera Helper Window has been installed and started."
+echo "App:       $TARGET_APP"
+echo "Log:       $LOG_FILE"
+echo "Error log: $ERROR_LOG_FILE"
 echo
-echo "Falls macOS fragt, erlaube bitte den Kamerazugriff."
+echo "If macOS asks, please allow camera access."

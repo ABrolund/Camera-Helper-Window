@@ -9,7 +9,7 @@ MACOS_DIR="$CONTENTS_DIR/MacOS"
 
 cd "$ROOT_DIR"
 
-echo "Baue Release-Version ..."
+echo "Building release version ..."
 swift build -c release
 BIN_DIR="$(swift build -c release --show-bin-path)"
 
@@ -19,10 +19,10 @@ cp "$BIN_DIR/CameraHelperWindow" "$MACOS_DIR/CameraHelperWindow"
 cp "$ROOT_DIR/Resources/Info.plist" "$CONTENTS_DIR/Info.plist"
 chmod +x "$MACOS_DIR/CameraHelperWindow"
 
-# Eine Ad-hoc-Signatur gibt dem lokalen Build eine stabile Code-Signatur.
-# Das ist insbesondere für die macOS-Kameraberechtigung hilfreich.
+# An ad-hoc signature gives the local build a stable code signature.
+# This is particularly helpful for the macOS camera permission.
 if command -v codesign >/dev/null 2>&1; then
     codesign --force --deep --sign - "$APP_DIR"
 fi
 
-echo "Fertig: $APP_DIR"
+echo "Done: $APP_DIR"

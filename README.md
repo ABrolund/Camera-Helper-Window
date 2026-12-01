@@ -1,36 +1,36 @@
 # Camera Helper Window
 
-Ein kleiner macOS-Hintergrundhelfer, der automatisch ein schwebendes, gespiegeltes Kamerafenster einblendet, sobald **irgendeine Kamera** von einer Anwendung verwendet wird.
+A small macOS background helper that automatically shows a floating, mirrored camera window as soon as **any camera** is used by an application.
 
-## Verhalten
+## Behavior
 
-- Eine beliebige Kamera wird aktiv → die Vorschau erscheint.
-- Die Vorschau steht immer im Vordergrund.
-- Das Fenster sitzt oben mittig auf dem breitesten angeschlossenen Bildschirm.
-- Das Bild ist gespiegelt, im 16:9-Format und hat abgerundete Ecken.
-- Das Fenster kann mit der Maus verschoben werden.
-- Wird die Kamera nicht mehr verwendet, verschwindet das Fenster nach ungefähr fünf bis sechs Sekunden.
-- Sind mehrere Kameras gleichzeitig aktiv, gewinnt die zuerst von macOS gemeldete Kamera.
-- Wird die erste Kamera ausgeschaltet, während eine andere aktiv ist, wechselt die Vorschau automatisch.
-- Es werden keine Administratorrechte benötigt.
+- Any camera becomes active → the preview appears.
+- The preview always stays on top.
+- The window sits at the top center of the widest connected screen.
+- The image is mirrored, 16:9, with rounded corners.
+- The window can be moved with the mouse.
+- When the camera is no longer in use, the window disappears after about five to six seconds.
+- If several cameras are active at the same time, the camera reported first by macOS wins.
+- If the first camera is turned off while another one is active, the preview switches automatically.
+- No administrator rights are required.
 
-Getestete Kameraklassen des ursprünglichen Prototyps:
+Camera types tested with the original prototype:
 
-- externe USB-Kamera
-- integrierte MacBook-Kamera
+- external USB camera
+- built-in MacBook camera
 - iPhone Continuity Camera
 - Desk View Camera
 
-> **Hinweis:** Der ursprüngliche Swift-Prototyp wurde auf dem Ziel-Mac erfolgreich mit einer USB-Kamera und Microsoft Teams getestet. Diese verallgemeinerte, als App gebaute Version konnte in der Linux-Erstellungsumgebung nicht auf echter macOS-Hardware kompiliert oder ausgeführt werden. Der erste Build und Test müssen deshalb auf dem Mac erfolgen.
+**Note:** The original Swift prototype was successfully tested on the target Mac with a USB camera and Microsoft Teams. This generalized version, built as an app, could not be compiled or run on real macOS hardware in the Linux build environment. The first build and test must therefore be done on the Mac.
 
-## Voraussetzungen
+## Requirements
 
-- macOS 14 oder neuer
-- Swift 5.10 oder neuer; getestet wurde die Umgebung zuvor mit Swift 6.4
-- Kamerazugriff für **Camera Helper Window**
-- Keine zusätzlichen Pakete und keine Administratorrechte
+- macOS 14 or later
+- Swift 5.10 or later; the environment was previously tested with Swift 6.4
+- Camera access for **Camera Helper Window**
+- No additional packages and no administrator rights
 
-Swift-Version prüfen:
+Check the Swift version:
 
 ```bash
 swift --version
@@ -38,41 +38,41 @@ swift --version
 
 ## Installation
 
-Repository klonen und in das Verzeichnis wechseln:
+Clone the repository and change into the directory:
 
 ```bash
 git clone https://github.com/ABrolund/Camera-Helper-Window.git
 cd Camera-Helper-Window
 ```
 
-Installer ausführbar machen und starten:
+Make the installer executable and run it:
 
 ```bash
 chmod +x scripts/*.sh
 ./scripts/install.sh
 ```
 
-Der Installer erledigt Folgendes:
+The installer does the following:
 
-1. Er baut eine Release-Version mit Swift Package Manager.
-2. Er erstellt `Camera Helper Window.app` mit einer lokalen Ad-hoc-Signatur.
-3. Er kopiert die App nach `~/Applications/`.
-4. Er installiert einen LaunchAgent unter `~/Library/LaunchAgents/`.
-5. Er startet den Hintergrundhelfer sofort und künftig bei jeder Anmeldung.
+- It builds a release version with Swift Package Manager.
+- It creates `Camera Helper Window.app` with a local ad-hoc signature.
+- It copies the app to `~/Applications/`.
+- It installs a LaunchAgent in `~/Library/LaunchAgents/`.
+- It starts the background helper immediately and at every future login.
 
-Beim ersten Start fragt macOS nach Kamerazugriff. Bitte **erlauben**. Falls keine Abfrage erscheint:
+On first launch, macOS asks for camera access. Please **allow** it. If no prompt appears:
 
-1. **Systemeinstellungen** öffnen.
-2. **Datenschutz & Sicherheit → Kamera** öffnen.
-3. **Camera Helper Window** aktivieren.
+1. Open **System Settings**.
+2. Open **Privacy & Security → Camera**.
+3. Enable **Camera Helper Window**.
 
-Danach den Helfer neu starten:
+Then restart the helper:
 
 ```bash
 launchctl kickstart -k "gui/$(id -u)/com.andreasbrolund.CameraHelperWindow"
 ```
 
-## Manueller Build ohne Installation
+## Manual build without installation
 
 ```bash
 chmod +x scripts/build-app.sh
@@ -80,97 +80,97 @@ chmod +x scripts/build-app.sh
 open "dist/Camera Helper Window.app"
 ```
 
-Der Build liegt anschließend hier:
+The build is then located here:
 
 ```text
 dist/Camera Helper Window.app
 ```
 
-## Deinstallation
+## Uninstall
 
 ```bash
 ./scripts/uninstall.sh
 ```
 
-Die Logdateien bleiben absichtlich erhalten und können bei Bedarf manuell gelöscht werden:
+The log files are intentionally kept and can be deleted manually if needed:
 
 ```bash
 rm -f ~/Library/Logs/CameraHelperWindow.log
 rm -f ~/Library/Logs/CameraHelperWindow.error.log
 ```
 
-## Konfiguration
+## Configuration
 
-Die zentralen Einstellungen stehen in:
+The central settings are located in:
 
 ```text
 Sources/CameraHelperWindow/ApplicationController.swift
 ```
 
-Wichtige Werte:
+Key values:
 
-| Einstellung | Standard | Bedeutung |
-|---|---:|---|
-| `previewWidth` | `320` | Breite des Vorschaufensters in Punkten |
-| `topMargin` | `0` | Abstand zum oberen Rand des sichtbaren Bildschirmbereichs |
-| `cornerRadius` | `10` | Rundung der Fensterecken |
-| `checkInterval` | `5.0` | Sekunden zwischen den Aktivitätsprüfungen |
-| `probePause` | `0.8` | Dauer der kurzen internen Aufnahmepause |
-| `monitorInterval` | `1.0` | Prüfintervall, solange kein Fenster sichtbar ist |
+| Setting | Default | Meaning |
+|---|---|---|
+| `previewWidth` | `320` | Width of the preview window in points |
+| `topMargin` | `0` | Distance from the top of the visible screen area |
+| `cornerRadius` | `10` | Rounding of the window corners |
+| `checkInterval` | `5.0` | Seconds between activity checks |
+| `probePause` | `0.8` | Duration of the short internal capture pause |
+| `monitorInterval` | `1.0` | Check interval while no window is visible |
 
-Nach einer Änderung erneut installieren:
+After a change, reinstall:
 
 ```bash
 ./scripts/install.sh
 ```
 
-## Warum die Vorschau regelmäßig kurz pausiert
+## Why the preview pauses briefly at regular intervals
 
-Die Vorschau verwendet die Kamera selbst. Dadurch meldet macOS die Kamera weiterhin als aktiv, selbst wenn Teams, FaceTime, Zoom oder eine andere Anwendung sie bereits ausgeschaltet hat.
+The preview uses the camera itself. As a result, macOS keeps reporting the camera as active, even if Teams, FaceTime, Zoom, or another application has already turned it off.
 
-Deshalb stoppt der Helfer seine eigene Aufnahme alle fünf Sekunden für 0,8 Sekunden und prüft dann über CoreMediaIO, ob noch eine andere Anwendung die Kamera verwendet. Das letzte Bild bleibt währenddessen sichtbar, sodass das Fenster nicht flackern sollte.
+Therefore, every five seconds the helper stops its own capture for 0.8 seconds and then uses CoreMediaIO to check whether another application is still using the camera. The last frame stays visible during this time, so the window should not flicker.
 
-## Logs und Fehlersuche
+## Logs and troubleshooting
 
-Standard-Log:
+Standard log:
 
 ```bash
 tail -f ~/Library/Logs/CameraHelperWindow.log
 ```
 
-Fehler-Log:
+Error log:
 
 ```bash
 tail -f ~/Library/Logs/CameraHelperWindow.error.log
 ```
 
-LaunchAgent-Status:
+LaunchAgent status:
 
 ```bash
 launchctl print "gui/$(id -u)/com.andreasbrolund.CameraHelperWindow"
 ```
 
-### Fenster erscheint nicht
+### Window does not appear
 
-- Prüfen, ob die App Kamerazugriff hat.
-- Prüfen, ob die Kamera in der verwendeten Anwendung wirklich aktiv ist.
-- Die beiden Logdateien kontrollieren.
-- Den Helfer mit dem oben gezeigten `launchctl kickstart`-Befehl neu starten.
+- Check whether the app has camera access.
+- Check whether the camera is really active in the application being used.
+- Check both log files.
+- Restart the helper with the `launchctl kickstart` command shown above.
 
-### Fenster verschwindet nicht
+### Window does not disappear
 
-Falls CoreMediaIO auf einem bestimmten Mac langsamer aktualisiert wird, `probePause` beispielsweise von `0.8` auf `1.2` erhöhen und `./scripts/install.sh` erneut ausführen.
+If CoreMediaIO updates more slowly on a particular Mac, increase `probePause`, for example from `0.8` to `1.2`, and run `./scripts/install.sh` again.
 
-### Build schlägt fehl
+### Build fails
 
-Die vollständige Terminal-Ausgabe sichern. Besonders wichtig sind:
+Save the complete terminal output. The following are especially important:
 
 ```bash
 swift --version
 sw_vers
 ```
 
-## Projektstruktur
+## Project structure
 
 ```text
 .
@@ -191,13 +191,13 @@ sw_vers
         └── main.swift
 ```
 
-## Datenschutz
+## Privacy
 
-- Es werden keine Bilder gespeichert.
-- Es werden keine Kamerabilder oder Nutzungsdaten übertragen.
-- Die Bildverarbeitung findet ausschließlich lokal im Arbeitsspeicher statt.
-- Die Logs enthalten nur Zeitpunkte, Kameranamen und Zustandswechsel.
+- No images are stored.
+- No camera images or usage data are transmitted.
+- Image processing happens exclusively locally in memory.
+- The logs only contain timestamps, camera names, and state changes.
 
-## Lizenz
+## License
 
-MIT License – siehe [LICENSE](LICENSE).
+MIT License – see [LICENSE](LICENSE).

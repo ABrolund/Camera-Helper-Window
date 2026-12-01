@@ -23,7 +23,7 @@
     <key>LSUIElement</key>
     <true/>
     <key>NSCameraUsageDescription</key>
-    <string>Camera Helper Window benötigt Kamerazugriff, um die aktive Kamera in einem kleinen Vorschaufenster anzuzeigen.</string>
+    <string>Camera Helper Window needs camera access to show the active camera in a small preview window.</string>
     <key>NSHighResolutionCapable</key>
     <true/>
 </dict>

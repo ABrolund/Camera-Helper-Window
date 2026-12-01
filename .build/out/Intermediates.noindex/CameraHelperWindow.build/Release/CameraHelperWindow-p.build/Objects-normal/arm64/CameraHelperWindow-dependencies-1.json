@@ -1,0 +1,753 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "AVFAudio",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AVFAudio-1ZWEQ1UD5RFZG.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "AVFoundation",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AVFoundation-3SAFNSHZB6380.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Accessibility",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-3F4NCIL5HFDT9.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AppKit",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-U5H6SIMGEWDN.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AudioToolbox",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-3987TYNWMPBF1.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ColorSync",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-1HNZPQNNUY617.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-1MIBXUE5SMBAT.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreAudio",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-3JKFX8L8UANN7.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreData",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-2796NNEA1YRX6.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-3IU0CAQPWOB34.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreGraphics",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-1G444QAWQEXHX.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreImage",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-25QKUXI17D69F.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-1OJMTBDNEW9TY.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreMedia",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-3GO7MQJWCDTCW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreMediaIO",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMediaIO-1DD6AVD1D66VU.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreText",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-3VXLFIKN0PAPW.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreTransferable",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-2KGA2GG87WJMU.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreVideo",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-2X4QYMX8ZK1O3.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-1R0E4P8GU0YD2.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DataDetection",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-3UC3O5EOLIVA7.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DeveloperToolsSupport",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-31W6RZLNCL8R0.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-2U1DQX2ZRIAY3.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-1B5CI2Y7ORO9N.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-3VY2OPD5JU4S3.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ImageIO",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-2U5OTJ8O2VS9O.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "MediaToolbox",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/MediaToolbox-32WPEERXJPJII.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Metal",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-20Q4HVHZ8X6AJ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "OSLog",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-DRM9UMKECUS7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-348T0UMN5PV2L.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-QJYB7JEVDT2C.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuartzCore",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-VRX5QHB7WFFI.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Spatial",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-3L6R1GXKM3FUZ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-LEI36Y68K2NZ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUICore",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-T3LYQ1HOI868.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Symbols",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-1UFIOK0MMEV2L.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Synchronization",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-26SOZC9L2S4VD.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/System-3BZY1AXKRTJY8.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-2RXRWIRM6M0JP.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "VideoToolbox",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/VideoToolbox-UZGK8GMJCUA2.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-21DC2NYH9ITDI.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-12T2B2QQ6JW6Z.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-26D29VG125B0Z.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-2QEIG9AAW8TDU.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-26UIK35ZPLDFF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-1N878YJB7HMRY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-1V2520TDPJ7OF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "os",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/os-21PVXW33KSMIK.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "simd",
+    "modulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/simd-3VD49MMP5LX03.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/AVFAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AVFAudio-2NCY4N6CQZUS5SZ6VKJ83BIN0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AVFAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/AVFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AVFoundation-4WHU31EWSX7D3YSC7ITXI8ZMY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AVFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-8YXRHSCC0KZKVW3CPO6DO5XCB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Accessibility"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/AppKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-37ZQI8PFCHRQWF1U5FAARMQCE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AppKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-HFP39ESAC63LFJJQNOWGOB69.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ApplicationServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/AudioToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-6NXQPDVZ9Z6R0KWCXEUYP8ZF8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AudioToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-1GC7WQ8FAZB6ACQM9H5LK91B5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/cups.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-ABS0K90UH48WWRVC768KWD3J6.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CUPS"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Carbon.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Carbon-8S7T9GNWZGRY0D9MQKELUAZ66.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Carbon"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-D07WY8BAST93R18IY36BP74QI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ColorSync"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-2KBL9YEG7OM7UV5TLU3WVDCYP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-DRWA38H8YLPCSL6UAY4FAEF0K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudioTypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreData.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-B2G3BTIXN3PKAHAL5BRZ30T0P.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreData"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-BOZF0T22PHYMIPH9T302A6HLJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-107PU06LNQQ3X8NXNFIJTPS62.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreGraphics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-CRE2TA3U5B42RURC5REG33DH7.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreImage"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreMIDI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-5DDOD77Q8KF4R8CMTEA0J0OLB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-263JRI5YIBHZUM0QR4IZO17JA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMedia"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreMediaIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMediaIO-DY0AIJI4NPTA96JGPJQFJQNXX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMediaIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-6AWIEO6GOSUYEWUPQTL31PFTV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-DFJCY6IYXCCH7JRZHUFUYARVH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreText"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-97XHWMO4UWEZU4A66H4YB24R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreTransferable"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-2EWB1LZ3M5G72JE0W4DLGJHS3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreVideo"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-1M0F2G176FX4RCWP5NNW2GRK3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-6MSRX8804TUGP8D0DQXAYRR19.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DataDetection"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-424WW8CRFI5IFYQA1E4AP1KPC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DeveloperToolsSupport"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-3M6VSYPQLM10Y5T320E7T0FVA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-MO46VBFY1423ZQS3ZCR7JUKU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-D1ZRBG1EYFDEJ7K6PTEK6OOIW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-7ZPOOUS7D3KHOAKL1KPUCF0YS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-7T13R1N9IPCT4JCK7MQA44EBH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOSurface"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-5MA1B01QYESFDU8CQXED8WN0N.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ImageIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-656UESAY9BJNST4RGCRDJK12T.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/MediaToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/MediaToolbox-1A083NACP08IDDWHLRVPOR68K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MediaToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-8R6HQWT0M7MAQ7XAJ1A1Q117Z.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Metal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-BW96MK2TERD69SWWUWU7T7RKQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OSLog"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-CUOVAM2YQDWHTB3T3EVT4ISVY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-5IRRGH1VDFEFAP5TSFO55TVIZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OpenGL"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-MXGZQZ6DQR082RA5804HQG7K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuartzCore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Security-EE4L7PFIZ8KAOBKGAFCSO0GH0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/Spatial\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-80CH1U6XJ8ZAT8OGTEG0EUNTP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Spatial"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-3MGYGIHKRN2N1ZAXXKRYHG8D1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-1D1O30051N6910ZNK0P2M65OH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUICore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-7BK4VC64UL2BMO2PQ444OV7JX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Symbols"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-4TYFTTT1CCES46RRHV2SGEZGR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/VideoToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/VideoToolbox-A5BLP7BJNICIS8UBGWT3F94QM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "VideoToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-4L1AVLYK2Z99YKQ0KYKH9PD8J.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-3MATPRGE3WY39YHZMQVAKZDFK.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-8R32QS1X836G5446BIMN8FAW3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-54GTV8DNFDZUQNGAA2S08YHWM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_intrinsics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-C9PSI5J6W3ZJ4IEMUDG6VPEFR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-ELXR828JFW5HG5B9BBI4BHVTR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-4HBH41WGLQFM99BOQFX4DX9M8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-7WOU063O0QAA0AFCG1P4CDO7W.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdatomic"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-2V5PRA80UH3Q212ZUERR74NWB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-DASZUESFTDSRSDUXRX1ZHO36Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-BCE49D0JYY6DJKI6TCPH5Z1XO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-88CVBWO8YV9T2GMEXGDD6WVJ8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_tgmath"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-7S2ZOLMH44YUA4GG2YGSNM70T.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-4JFKUIKP6M4451KLXEJCJ18H2.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-AMT7PGSU5WCXQMYWDCIMUDABS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-EXHVC8DSPXA16FBR0037KZZZU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/launch-2GPLVXH09LUA7513ONIIDB8LT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-DIPZFKEJJQIKU84GNWT2UBKDS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-LMOTOSQRJUCXE03G1YUSAQVF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/os-D13TX1O1QXST9RYPS2314D17W.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-EYWEQC5IV0ZSWEJ189I26TUCM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-4NWVLADJUSYPJLKJ4DTE5PX2E.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-55G0MSOUM63TIFKNI8Y3UB04Z.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-3LDCFT3T08MCPSAUM6ZJBIK0E.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/simd\/module.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/simd-BF3TLXI5MBQBHOXX4TYBA64WB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "simd"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-EBL4M7XZCA046IW34DSVZQKPJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/andreasbrolund\/Documents\/Sources\/Camera Helper Window\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-72W5413I27NAPUNI72XI5GM91.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]
